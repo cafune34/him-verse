@@ -1,0 +1,184 @@
+{
+  "surumler": {
+    "Python": "3.12.10",
+    "platform": "Windows x64",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "kaynak": {
+    "dosya": "LLCP2025.XPT",
+    "bayt": 799971280,
+    "sha256": "D99262F8854F018A600C3538EE78E4308569AF700ABE6B92B36180336C24DEC2",
+    "satir": 356158,
+    "sutun": 283,
+    "parca": 36
+  },
+  "alanlar": {
+    "sorular": [
+      "DIABETE4",
+      "CVDINFR4",
+      "CVDCRHD4",
+      "CHCCOPD3",
+      "CHCKDNY2"
+    ],
+    "girdiler": [
+      "_BMI5",
+      "SLEPTIM1",
+      "CHILDREN",
+      "_AGEG5YR",
+      "SEXVAR",
+      "_RACE",
+      "EDUCA",
+      "INCOME3",
+      "EMPLOY1",
+      "MARITAL",
+      "RENTHOM1",
+      "_SMOKER3",
+      "ECIGNOW3",
+      "PRIMINS2",
+      "PERSDOC3",
+      "CHECKUP1",
+      "VETERAN3",
+      "EXERANY2",
+      "DRNKANY6",
+      "MEDCOST1"
+    ],
+    "gruplar": [
+      "DIABETES",
+      "HEART",
+      "COPD",
+      "KIDNEY"
+    ],
+    "toplam": "POSITIVE_GROUPS",
+    "hedef": "MULTI_CHRONIC"
+  },
+  "hedef": {
+    "gruplar": {
+      "DIABETES": {
+        "Pozitif": 51827,
+        "Negatif": 303549,
+        "Belirsiz": 782
+      },
+      "HEART": {
+        "Pozitif": 31687,
+        "Negatif": 320458,
+        "Belirsiz": 4013
+      },
+      "COPD": {
+        "Pozitif": 28533,
+        "Negatif": 326003,
+        "Belirsiz": 1622
+      },
+      "KIDNEY": {
+        "Pozitif": 19215,
+        "Negatif": 335462,
+        "Belirsiz": 1481
+      }
+    },
+    "birden_cok_belirsiz": 587,
+    "dislanan": 6984,
+    "gecerli": 349174,
+    "sinif_0": 322416,
+    "sinif_1": 26758,
+    "pozitif_grup_histogrami": {
+      "0": 255331,
+      "1": 67085,
+      "2": 20559,
+      "3": 5329,
+      "4": 870
+    }
+  },
+  "ayrim": {
+    "algoritma": "train_test_split",
+    "test_size": 0.2,
+    "shuffle": true,
+    "stratify": "y",
+    "random_state": 42,
+    "egitim": 279339,
+    "test": 69835,
+    "kesisim": 0
+  },
+  "capraz_dogrulama": {
+    "algoritma": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "katlar": [
+      {
+        "Kat": 1,
+        "Öğrenme": 223471,
+        "Öğr. 0": 206346,
+        "Öğr. 1": 17125,
+        "Doğrulama": 55868,
+        "Doğ. 0": 51587,
+        "Doğ. 1": 4281
+      },
+      {
+        "Kat": 2,
+        "Öğrenme": 223471,
+        "Öğr. 0": 206346,
+        "Öğr. 1": 17125,
+        "Doğrulama": 55868,
+        "Doğ. 0": 51587,
+        "Doğ. 1": 4281
+      },
+      {
+        "Kat": 3,
+        "Öğrenme": 223471,
+        "Öğr. 0": 206346,
+        "Öğr. 1": 17125,
+        "Doğrulama": 55868,
+        "Doğ. 0": 51587,
+        "Doğ. 1": 4281
+      },
+      {
+        "Kat": 4,
+        "Öğrenme": 223471,
+        "Öğr. 0": 206347,
+        "Öğr. 1": 17124,
+        "Doğrulama": 55868,
+        "Doğ. 0": 51586,
+        "Doğ. 1": 4282
+      },
+      {
+        "Kat": 5,
+        "Öğrenme": 223472,
+        "Öğr. 0": 206347,
+        "Öğr. 1": 17125,
+        "Doğrulama": 55867,
+        "Doğ. 0": 51586,
+        "Doğ. 1": 4281
+      }
+    ],
+    "kat_ici_kesisim": 0,
+    "test_kesisimi": 0,
+    "dogrulama_tekrari": 1,
+    "ogrenme_tekrari": 4
+  },
+  "sira_kurali": "Sıfır tabanlı ham kaynak konumu. Dönen sırayı koru. SHA-256(np.asarray(ids, dtype='<i8').tobytes(order='C'))",
+  "sira_sha256": {
+    "gecerli": "b96d3a45d0732ec84a81e6b552f0a1b1c9793ef970b88d1cd6024f7d166c5891",
+    "egitim": "124a6a0ebf369a510988428dc27b539d382ef840a860caf6f87822563c742d6e",
+    "test": "f48f61786130cf8cc31df168d69829d08bbaec9297b4f556d674cf68c7cffb22",
+    "kat_1_ogrenme": "f7eef4c6bd79964e9ab5aaf93026afa85f405d0723fd889fb791a60ab7411981",
+    "kat_1_dogrulama": "7632289464c158a71e8d997b22e4b996154e1e1fff39cf12663e2b219b2e4446",
+    "kat_2_ogrenme": "fd75d3dcf0fdac73ba1056d3965170f62bdb31ab4f1399dea01e6241c9cb89ff",
+    "kat_2_dogrulama": "e44f2434cca321c97a421df4d275fd467e8b573b9c929658fa0023d0ee848e83",
+    "kat_3_ogrenme": "2d4d1892ed057d7992c6e63691bf8562fe4a656d05528be8d3399b58816ad462",
+    "kat_3_dogrulama": "a7d679f85fb557b32426329d97b98670562d2d5f08ab90e9443189e15e96f5b3",
+    "kat_4_ogrenme": "71f3ffe2d83fe45932bea088b652e08c60dcdfdd5b582be3cba01cc4489483a4",
+    "kat_4_dogrulama": "cda0635f2403bf564539182e39ad384324de7564aadedba2b19c780755576756",
+    "kat_5_ogrenme": "515dcc8804bf5875efca45e8ee0be93c372b47ae7006b253a460fbfe399a12a9",
+    "kat_5_dogrulama": "08baf726f46c219d9535802e8227ede4e72bcc43e7ad1dee23aecaa269646c31"
+  },
+  "ayni_sira_dogrulandi": true,
+  "sentetik": {
+    "kombinasyon": 4375,
+    "elle_belirlenen": 6,
+    "kod_kontrolleri": true
+  }
+}
