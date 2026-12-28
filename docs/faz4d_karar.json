@@ -1,0 +1,1494 @@
+{
+  "decision": {
+    "version": "4D.1",
+    "git_source": "18680f0eec1d96fceb395641f32cd3d65d922114",
+    "input_sha256": {
+      "HakanDolay_23040301075_HIM-VERSE_FET445_1.ipynb": "1ccd69dcc2b8e1e238fb8a42decbd0522aeda598b00b934f5f244cc1af7308f2",
+      "IremAltuntas_23040301098_HIM-VERSE_FET445_3.ipynb": "ee14a22aef70429be86dad1aa02948c62fe4bde2bec120ba5b941f8145abbd8a",
+      "MertBilge_23040301097_HIM-VERSE_FET445_2.ipynb": "7391537006dae8e17e898bf4886e5ac7a680facb977b62ebde1cd4fa4b8fad2b",
+      "docs/bolme_kontrol.json": "7ddb00cb9831e7998200a168009ac8fd093071774a50dfab5cf096ff39ea5e0e",
+      "docs/ortak_protokol.md": "41d0f3657d6e139d0529ed76ad2bbf6b1191118b2ee90c8f7ce468006aeaf1d2",
+      "docs/veri_sozlugu.csv": "4656e6f29233649a24c0dab9f087fdab7e41334ffccf75005038a75faf63bf41"
+    },
+    "test_opened": false,
+    "control": {
+      "surumler": {
+        "Python": "3.12.10",
+        "platform": "Windows x64",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.10.0",
+        "ipykernel": "7.4.0",
+        "nbformat": "5.11.1",
+        "nbclient": "0.11.0"
+      },
+      "kaynak": {
+        "dosya": "LLCP2025.XPT",
+        "bayt": 799971280,
+        "sha256": "D99262F8854F018A600C3538EE78E4308569AF700ABE6B92B36180336C24DEC2",
+        "satir": 356158,
+        "sutun": 283,
+        "parca": 36
+      },
+      "alanlar": {
+        "sorular": [
+          "DIABETE4",
+          "CVDINFR4",
+          "CVDCRHD4",
+          "CHCCOPD3",
+          "CHCKDNY2"
+        ],
+        "girdiler": [
+          "_BMI5",
+          "SLEPTIM1",
+          "CHILDREN",
+          "_AGEG5YR",
+          "SEXVAR",
+          "_RACE",
+          "EDUCA",
+          "INCOME3",
+          "EMPLOY1",
+          "MARITAL",
+          "RENTHOM1",
+          "_SMOKER3",
+          "ECIGNOW3",
+          "PRIMINS2",
+          "PERSDOC3",
+          "CHECKUP1",
+          "VETERAN3",
+          "EXERANY2",
+          "DRNKANY6",
+          "MEDCOST1"
+        ],
+        "gruplar": [
+          "DIABETES",
+          "HEART",
+          "COPD",
+          "KIDNEY"
+        ],
+        "toplam": "POSITIVE_GROUPS",
+        "hedef": "MULTI_CHRONIC"
+      },
+      "hedef": {
+        "gruplar": {
+          "DIABETES": {
+            "Pozitif": 51827,
+            "Negatif": 303549,
+            "Belirsiz": 782
+          },
+          "HEART": {
+            "Pozitif": 31687,
+            "Negatif": 320458,
+            "Belirsiz": 4013
+          },
+          "COPD": {
+            "Pozitif": 28533,
+            "Negatif": 326003,
+            "Belirsiz": 1622
+          },
+          "KIDNEY": {
+            "Pozitif": 19215,
+            "Negatif": 335462,
+            "Belirsiz": 1481
+          }
+        },
+        "birden_cok_belirsiz": 587,
+        "dislanan": 6984,
+        "gecerli": 349174,
+        "sinif_0": 322416,
+        "sinif_1": 26758,
+        "pozitif_grup_histogrami": {
+          "0": 255331,
+          "1": 67085,
+          "2": 20559,
+          "3": 5329,
+          "4": 870
+        }
+      },
+      "ayrim": {
+        "algoritma": "train_test_split",
+        "test_size": 0.2,
+        "shuffle": true,
+        "stratify": "y",
+        "random_state": 42,
+        "egitim": 279339,
+        "test": 69835,
+        "kesisim": 0
+      },
+      "capraz_dogrulama": {
+        "algoritma": "StratifiedKFold",
+        "n_splits": 5,
+        "shuffle": true,
+        "random_state": 42,
+        "katlar": [
+          {
+            "Kat": 1,
+            "Öğrenme": 223471,
+            "Öğr. 0": 206346,
+            "Öğr. 1": 17125,
+            "Doğrulama": 55868,
+            "Doğ. 0": 51587,
+            "Doğ. 1": 4281
+          },
+          {
+            "Kat": 2,
+            "Öğrenme": 223471,
+            "Öğr. 0": 206346,
+            "Öğr. 1": 17125,
+            "Doğrulama": 55868,
+            "Doğ. 0": 51587,
+            "Doğ. 1": 4281
+          },
+          {
+            "Kat": 3,
+            "Öğrenme": 223471,
+            "Öğr. 0": 206346,
+            "Öğr. 1": 17125,
+            "Doğrulama": 55868,
+            "Doğ. 0": 51587,
+            "Doğ. 1": 4281
+          },
+          {
+            "Kat": 4,
+            "Öğrenme": 223471,
+            "Öğr. 0": 206347,
+            "Öğr. 1": 17124,
+            "Doğrulama": 55868,
+            "Doğ. 0": 51586,
+            "Doğ. 1": 4282
+          },
+          {
+            "Kat": 5,
+            "Öğrenme": 223472,
+            "Öğr. 0": 206347,
+            "Öğr. 1": 17125,
+            "Doğrulama": 55867,
+            "Doğ. 0": 51586,
+            "Doğ. 1": 4281
+          }
+        ],
+        "kat_ici_kesisim": 0,
+        "test_kesisimi": 0,
+        "dogrulama_tekrari": 1,
+        "ogrenme_tekrari": 4
+      },
+      "sira_kurali": "Sıfır tabanlı ham kaynak konumu. Dönen sırayı koru. SHA-256(np.asarray(ids, dtype='<i8').tobytes(order='C'))",
+      "sira_sha256": {
+        "gecerli": "b96d3a45d0732ec84a81e6b552f0a1b1c9793ef970b88d1cd6024f7d166c5891",
+        "egitim": "124a6a0ebf369a510988428dc27b539d382ef840a860caf6f87822563c742d6e",
+        "test": "f48f61786130cf8cc31df168d69829d08bbaec9297b4f556d674cf68c7cffb22",
+        "kat_1_ogrenme": "f7eef4c6bd79964e9ab5aaf93026afa85f405d0723fd889fb791a60ab7411981",
+        "kat_1_dogrulama": "7632289464c158a71e8d997b22e4b996154e1e1fff39cf12663e2b219b2e4446",
+        "kat_2_ogrenme": "fd75d3dcf0fdac73ba1056d3965170f62bdb31ab4f1399dea01e6241c9cb89ff",
+        "kat_2_dogrulama": "e44f2434cca321c97a421df4d275fd467e8b573b9c929658fa0023d0ee848e83",
+        "kat_3_ogrenme": "2d4d1892ed057d7992c6e63691bf8562fe4a656d05528be8d3399b58816ad462",
+        "kat_3_dogrulama": "a7d679f85fb557b32426329d97b98670562d2d5f08ab90e9443189e15e96f5b3",
+        "kat_4_ogrenme": "71f3ffe2d83fe45932bea088b652e08c60dcdfdd5b582be3cba01cc4489483a4",
+        "kat_4_dogrulama": "cda0635f2403bf564539182e39ad384324de7564aadedba2b19c780755576756",
+        "kat_5_ogrenme": "515dcc8804bf5875efca45e8ee0be93c372b47ae7006b253a460fbfe399a12a9",
+        "kat_5_dogrulama": "08baf726f46c219d9535802e8227ede4e72bcc43e7ad1dee23aecaa269646c31"
+      },
+      "ayni_sira_dogrulandi": true,
+      "sentetik": {
+        "kombinasyon": 4375,
+        "elle_belirlenen": 6,
+        "kod_kontrolleri": true
+      }
+    },
+    "dictionary_fields": 31,
+    "training_shape": [
+      279339,
+      20
+    ],
+    "positives": 21406,
+    "environment": {
+      "Python": "3.12.10",
+      "platform": "Windows x64",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.10.0",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "blas_threads": 1,
+      "forest_jobs": 6
+    },
+    "nested_cv": {
+      "Dummy+Tam": {
+        "AP": [
+          0.076630904,
+          7.874330447727483e-06
+        ],
+        "Precision": [
+          0.0,
+          0.0
+        ],
+        "Recall": [
+          0.0,
+          0.0
+        ],
+        "F1": [
+          0.0,
+          0.0
+        ],
+        "gap": 0.0,
+        "width": "111"
+      },
+      "LR+Tam": {
+        "AP": [
+          0.305626446,
+          0.0043624014092790726
+        ],
+        "Precision": [
+          0.2520723365396556,
+          0.0032071330983201697
+        ],
+        "Recall": [
+          0.6510322432053431,
+          0.009835191609283808
+        ],
+        "F1": [
+          0.36342444771516635,
+          0.004665315211799986
+        ],
+        "gap": 0.001217114000000008,
+        "width": "111"
+      },
+      "LR+L1": {
+        "AP": [
+          0.305337612,
+          0.004311112780254079
+        ],
+        "Precision": [
+          0.25241595013272633,
+          0.002670497268913973
+        ],
+        "Recall": [
+          0.6525272319246017,
+          0.010855815488952323
+        ],
+        "F1": [
+          0.3640154114875586,
+          0.004387418392672601
+        ],
+        "gap": 0.0013113539999999979,
+        "width": "78–83"
+      },
+      "DT+Tam": {
+        "AP": [
+          0.253456302,
+          0.002784740511056641
+        ],
+        "Precision": [
+          0.21453402659303794,
+          0.004443210805169696
+        ],
+        "Recall": [
+          0.6621979350880862,
+          0.011642070610923174
+        ],
+        "F1": [
+          0.3240148493035427,
+          0.004172026809774844
+        ],
+        "gap": 0.031756511999999994,
+        "width": "111"
+      },
+      "DT+L1": {
+        "AP": [
+          0.25377647200000003,
+          0.003164016724903654
+        ],
+        "Precision": [
+          0.2143406395675824,
+          0.004249568013776156
+        ],
+        "Recall": [
+          0.6635057679125069,
+          0.010011778481632753
+        ],
+        "F1": [
+          0.32396211905273664,
+          0.004150507675870683
+        ],
+        "gap": 0.03106145399999999,
+        "width": "78–83"
+      },
+      "RF+Tam": {
+        "AP": [
+          0.292746054,
+          0.0041123901951942736
+        ],
+        "Precision": [
+          0.24305400127630322,
+          0.0012574184374859658
+        ],
+        "Recall": [
+          0.6490234976986283,
+          0.009159349961613121
+        ],
+        "F1": [
+          0.35365693840527773,
+          0.0024800311018717807
+        ],
+        "gap": 0.06046912400000002,
+        "width": "111"
+      },
+      "RF+L1": {
+        "AP": [
+          0.294084892,
+          0.003384305522676695
+        ],
+        "Precision": [
+          0.24435485653058064,
+          0.0014106572869000797
+        ],
+        "Recall": [
+          0.6514993146672767,
+          0.006322652832136197
+        ],
+        "F1": [
+          0.3554017957304546,
+          0.0018434531790855503
+        ],
+        "gap": 0.05779758200000003,
+        "width": "78–83"
+      },
+      "ET+Tam": {
+        "AP": [
+          0.28552956,
+          0.002175894877527396
+        ],
+        "Precision": [
+          0.23779080225554025,
+          0.0018205889023305316
+        ],
+        "Recall": [
+          0.6514524002247093,
+          0.010031792872432839
+        ],
+        "F1": [
+          0.3483904170654505,
+          0.0023735320878449334
+        ],
+        "gap": 0.058556838,
+        "width": "111"
+      },
+      "ET+L1": {
+        "AP": [
+          0.284799994,
+          0.0018226929922727046
+        ],
+        "Precision": [
+          0.23689039012942528,
+          0.0010783282909151274
+        ],
+        "Recall": [
+          0.6519664952325652,
+          0.006179311356138445
+        ],
+        "F1": [
+          0.3475052707835707,
+          0.0011925561922552133
+        ],
+        "gap": 0.05514914999999998,
+        "width": "78–83"
+      },
+      "LR+ANOVA": {
+        "AP": [
+          0.2828623,
+          0.005094272551724154
+        ],
+        "Precision": [
+          0.23800824516049995,
+          0.0024498249815621464
+        ],
+        "Recall": [
+          0.6484160211293921,
+          0.0080447602816414
+        ],
+        "F1": [
+          0.3482023291616793,
+          0.003681792338467004
+        ],
+        "gap": 0.000598951999999997,
+        "width": "30"
+      },
+      "DT+ANOVA": {
+        "AP": [
+          0.254726852,
+          0.003918486319731123
+        ],
+        "Precision": [
+          0.21406888276962638,
+          0.005668868386088116
+        ],
+        "Recall": [
+          0.668177508103379,
+          0.017101062100796992
+        ],
+        "F1": [
+          0.32413082856178244,
+          0.00463110943254201
+        ],
+        "gap": 0.027765728,
+        "width": "30"
+      },
+      "RF+ANOVA": {
+        "AP": [
+          0.280814124,
+          0.0045429104849072175
+        ],
+        "Precision": [
+          0.23692967116013763,
+          0.002951063625530707
+        ],
+        "Recall": [
+          0.6528075620844458,
+          0.0060745051456165995
+        ],
+        "F1": [
+          0.34766086475090624,
+          0.0032459485065979964
+        ],
+        "gap": 0.04876559600000001,
+        "width": "30"
+      },
+      "ET+ANOVA": {
+        "AP": [
+          0.274190596,
+          0.0037530874433431547
+        ],
+        "Precision": [
+          0.2287713264868237,
+          0.0014316235577115147
+        ],
+        "Recall": [
+          0.649817366439219,
+          0.006109499540472339
+        ],
+        "F1": [
+          0.3384008135212371,
+          0.0020008196863318104
+        ],
+        "gap": 0.03528897599999999,
+        "width": "30"
+      },
+      "LR+RFE": {
+        "AP": [
+          0.267575792,
+          0.005637230983867003
+        ],
+        "Precision": [
+          0.21996437836845562,
+          0.0037781158756411246
+        ],
+        "Recall": [
+          0.6487432657318037,
+          0.0049712111586647555
+        ],
+        "F1": [
+          0.3285250264672229,
+          0.004617400120425298
+        ],
+        "gap": -3.110800000001301e-05,
+        "width": "20"
+      },
+      "DT+RFE": {
+        "AP": [
+          0.257216216,
+          0.001731993220232107
+        ],
+        "Precision": [
+          0.21274746428927743,
+          0.005734798459246477
+        ],
+        "Recall": [
+          0.6636447110348551,
+          0.016684714972470312
+        ],
+        "F1": [
+          0.32208197120457477,
+          0.004946156401062339
+        ],
+        "gap": 0.023819457999999995,
+        "width": "20"
+      },
+      "RF+RFE": {
+        "AP": [
+          0.274670472,
+          0.004424795857954353
+        ],
+        "Precision": [
+          0.23092623131276996,
+          0.0018579231498255459
+        ],
+        "Recall": [
+          0.6488365381898291,
+          0.009453994171723646
+        ],
+        "F1": [
+          0.3406051662909952,
+          0.002190944065521931
+        ],
+        "gap": 0.049878237999999984,
+        "width": "20"
+      },
+      "ET+RFE": {
+        "AP": [
+          0.26733917,
+          0.0028845582970014705
+        ],
+        "Precision": [
+          0.21796752761708518,
+          0.0016773097820078102
+        ],
+        "Recall": [
+          0.6674296155165045,
+          0.01521002283702432
+        ],
+        "F1": [
+          0.32857483876614846,
+          0.001123454676256942
+        ],
+        "gap": 0.022997798000000003,
+        "width": "20"
+      }
+    },
+    "audit": {
+      "outer_records": 135,
+      "common_records": 25,
+      "common_searches": 20,
+      "summaries": 27,
+      "unique": 17,
+      "stored_fold_AP_digits": 8
+    },
+    "selection": {
+      "scope": "one per selector, full paths reference only",
+      "min_recall": 0.65,
+      "min_ap": 0.126630904,
+      "sort": [
+        "AP desc",
+        "F1 desc",
+        [
+          "LR",
+          "DT",
+          "RF",
+          "ET"
+        ]
+      ]
+    },
+    "tuning": {
+      "seed": 42,
+      "weights": [
+        null,
+        "balanced"
+      ],
+      "folds": 5,
+      "objective": "mean AP, first maximum",
+      "threshold": "pooled OOF, recall >= 0.65, max F1 then max threshold"
+    },
+    "finalists": {
+      "LR+L1": {
+        "candidate": "LR+L1",
+        "member": "Hakan",
+        "options": [
+          {
+            "class_weight": null,
+            "fold_ap": [
+              0.30913266939603495,
+              0.3025194590017554,
+              0.30161589891514246,
+              0.3025639178019343,
+              0.310856109190341
+            ],
+            "mean_ap": 0.3053376108610416
+          },
+          {
+            "class_weight": "balanced",
+            "fold_ap": [
+              0.3075125980178618,
+              0.30128193330305786,
+              0.30006984932214475,
+              0.30230595106451763,
+              0.3106678319953319
+            ],
+            "mean_ap": 0.30436763274058276
+          }
+        ],
+        "class_weight": null,
+        "threshold": 0.12911850732156824,
+        "operator": ">=",
+        "positive_class": 1,
+        "threshold_hex": "0x1.086f48b20928bp-3",
+        "within_2e_15": 1,
+        "pooled_oof": {
+          "TP": 13916,
+          "FP": 41092,
+          "FN": 7490,
+          "TN": 216841,
+          "AP": 0.3048524334530241,
+          "Precision": 0.25298138452588714,
+          "Recall": 0.6500981033355134,
+          "F1": 0.3642264506504044
+        },
+        "pipeline": {
+          "class": "Pipeline",
+          "params": {
+            "memory": null,
+            "steps": [
+              [
+                "pre",
+                {
+                  "class": "ColumnTransformer",
+                  "params": {
+                    "n_jobs": null,
+                    "remainder": "drop",
+                    "sparse_threshold": 1.0,
+                    "transformer_weights": null,
+                    "transformers": [
+                      [
+                        "num",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "median",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": null,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "median"
+                                  }
+                                }
+                              ],
+                              [
+                                "scale",
+                                {
+                                  "class": "StandardScaler",
+                                  "params": {
+                                    "copy": true,
+                                    "with_mean": true,
+                                    "with_std": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_BMI5",
+                          "SLEPTIM1",
+                          "CHILDREN"
+                        ]
+                      ],
+                      [
+                        "cat",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "missing",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": -1.0,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "constant"
+                                  }
+                                }
+                              ],
+                              [
+                                "encode",
+                                {
+                                  "class": "OneHotEncoder",
+                                  "params": {
+                                    "categories": "auto",
+                                    "drop": null,
+                                    "dtype": "float64",
+                                    "feature_name_combiner": "concat",
+                                    "handle_unknown": "ignore",
+                                    "max_categories": null,
+                                    "min_frequency": null,
+                                    "sparse_output": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_AGEG5YR",
+                          "SEXVAR",
+                          "_RACE",
+                          "EDUCA",
+                          "INCOME3",
+                          "EMPLOY1",
+                          "MARITAL",
+                          "RENTHOM1",
+                          "_SMOKER3",
+                          "ECIGNOW3",
+                          "PRIMINS2",
+                          "PERSDOC3",
+                          "CHECKUP1",
+                          "VETERAN3",
+                          "EXERANY2",
+                          "DRNKANY6",
+                          "MEDCOST1"
+                        ]
+                      ]
+                    ],
+                    "verbose": false,
+                    "verbose_feature_names_out": true
+                  }
+                }
+              ],
+              [
+                "select",
+                {
+                  "class": "SelectFromModel",
+                  "params": {
+                    "estimator": {
+                      "class": "LogisticRegression",
+                      "params": {
+                        "C": "deprecated",
+                        "alpha": 10.0,
+                        "class_weight": null,
+                        "dual": "deprecated",
+                        "fit_intercept": true,
+                        "intercept_scaling": "deprecated",
+                        "l1_ratio": 1.0,
+                        "max_iter": 2000,
+                        "random_state": 42,
+                        "solver": "newton-cd-gram",
+                        "tol": 0.0001,
+                        "verbose": 0,
+                        "warm_start": false
+                      }
+                    },
+                    "importance_getter": "auto",
+                    "max_features": null,
+                    "norm_order": 1,
+                    "prefit": false,
+                    "threshold": 1e-05
+                  }
+                }
+              ],
+              [
+                "dense",
+                "passthrough"
+              ],
+              [
+                "model",
+                {
+                  "class": "LogisticRegression",
+                  "params": {
+                    "C": "deprecated",
+                    "alpha": 1.0,
+                    "class_weight": null,
+                    "dual": "deprecated",
+                    "fit_intercept": true,
+                    "intercept_scaling": "deprecated",
+                    "l1_ratio": 0.0,
+                    "max_iter": 1000,
+                    "random_state": 42,
+                    "solver": "lbfgs",
+                    "tol": 0.0001,
+                    "verbose": 0,
+                    "warm_start": false
+                  }
+                }
+              ]
+            ],
+            "transform_input": [
+              "X_val"
+            ],
+            "verbose": false
+          }
+        },
+        "encoded_width": 111,
+        "selected_count": 81,
+        "selected_columns": [
+          "num___BMI5",
+          "num__SLEPTIM1",
+          "num__CHILDREN",
+          "cat___AGEG5YR_-1.0",
+          "cat___AGEG5YR_1.0",
+          "cat___AGEG5YR_2.0",
+          "cat___AGEG5YR_3.0",
+          "cat___AGEG5YR_4.0",
+          "cat___AGEG5YR_5.0",
+          "cat___AGEG5YR_6.0",
+          "cat___AGEG5YR_7.0",
+          "cat___AGEG5YR_9.0",
+          "cat___AGEG5YR_10.0",
+          "cat___AGEG5YR_11.0",
+          "cat___AGEG5YR_12.0",
+          "cat___AGEG5YR_13.0",
+          "cat__SEXVAR_1.0",
+          "cat___RACE_1.0",
+          "cat___RACE_3.0",
+          "cat___RACE_4.0",
+          "cat___RACE_5.0",
+          "cat___RACE_7.0",
+          "cat___RACE_8.0",
+          "cat__EDUCA_-1.0",
+          "cat__EDUCA_2.0",
+          "cat__EDUCA_3.0",
+          "cat__EDUCA_5.0",
+          "cat__EDUCA_6.0",
+          "cat__INCOME3_-1.0",
+          "cat__INCOME3_1.0",
+          "cat__INCOME3_2.0",
+          "cat__INCOME3_3.0",
+          "cat__INCOME3_4.0",
+          "cat__INCOME3_5.0",
+          "cat__INCOME3_6.0",
+          "cat__INCOME3_8.0",
+          "cat__INCOME3_9.0",
+          "cat__INCOME3_10.0",
+          "cat__INCOME3_11.0",
+          "cat__EMPLOY1_1.0",
+          "cat__EMPLOY1_2.0",
+          "cat__EMPLOY1_3.0",
+          "cat__EMPLOY1_4.0",
+          "cat__EMPLOY1_6.0",
+          "cat__EMPLOY1_7.0",
+          "cat__EMPLOY1_8.0",
+          "cat__MARITAL_-1.0",
+          "cat__MARITAL_2.0",
+          "cat__MARITAL_3.0",
+          "cat__MARITAL_4.0",
+          "cat__MARITAL_5.0",
+          "cat__RENTHOM1_-1.0",
+          "cat__RENTHOM1_1.0",
+          "cat__RENTHOM1_2.0",
+          "cat__RENTHOM1_3.0",
+          "cat___SMOKER3_-1.0",
+          "cat___SMOKER3_1.0",
+          "cat___SMOKER3_2.0",
+          "cat___SMOKER3_4.0",
+          "cat__ECIGNOW3_1.0",
+          "cat__ECIGNOW3_2.0",
+          "cat__PRIMINS2_1.0",
+          "cat__PRIMINS2_2.0",
+          "cat__PRIMINS2_3.0",
+          "cat__PRIMINS2_5.0",
+          "cat__PRIMINS2_7.0",
+          "cat__PRIMINS2_8.0",
+          "cat__PRIMINS2_88.0",
+          "cat__PERSDOC3_2.0",
+          "cat__PERSDOC3_3.0",
+          "cat__CHECKUP1_-1.0",
+          "cat__CHECKUP1_1.0",
+          "cat__CHECKUP1_3.0",
+          "cat__CHECKUP1_4.0",
+          "cat__VETERAN3_1.0",
+          "cat__EXERANY2_0.0",
+          "cat__EXERANY2_1.0",
+          "cat__DRNKANY6_0.0",
+          "cat__DRNKANY6_1.0",
+          "cat__MEDCOST1_0.0",
+          "cat__MEDCOST1_1.0"
+        ]
+      },
+      "RF+ANOVA": {
+        "candidate": "RF+ANOVA",
+        "member": "Mert",
+        "options": [
+          {
+            "class_weight": null,
+            "fold_ap": [
+              0.28707927512423786,
+              0.27708344268391344,
+              0.27679082302043184,
+              0.27910022000279927,
+              0.2840168618394143
+            ],
+            "mean_ap": 0.2808141245341593
+          },
+          {
+            "class_weight": "balanced",
+            "fold_ap": [
+              0.28551924575442805,
+              0.2751500160738568,
+              0.27707410737537275,
+              0.276836847903377,
+              0.2828369151566975
+            ],
+            "mean_ap": 0.27948342645274643
+          }
+        ],
+        "class_weight": null,
+        "threshold": 0.12913401683655026,
+        "operator": ">=",
+        "positive_class": 1,
+        "threshold_hex": "0x1.08776a58e9ab9p-3",
+        "within_2e_15": 1,
+        "pooled_oof": {
+          "TP": 13922,
+          "FP": 44704,
+          "FN": 7484,
+          "TN": 213229,
+          "AP": 0.2804236210310264,
+          "Precision": 0.23747142905877938,
+          "Recall": 0.6503783985798375,
+          "F1": 0.3479108356657337
+        },
+        "pipeline": {
+          "class": "Pipeline",
+          "params": {
+            "memory": null,
+            "steps": [
+              [
+                "pre",
+                {
+                  "class": "ColumnTransformer",
+                  "params": {
+                    "n_jobs": null,
+                    "remainder": "drop",
+                    "sparse_threshold": 1.0,
+                    "transformer_weights": null,
+                    "transformers": [
+                      [
+                        "num",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "median",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": null,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "median"
+                                  }
+                                }
+                              ],
+                              [
+                                "scale",
+                                {
+                                  "class": "StandardScaler",
+                                  "params": {
+                                    "copy": true,
+                                    "with_mean": true,
+                                    "with_std": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_BMI5",
+                          "SLEPTIM1",
+                          "CHILDREN"
+                        ]
+                      ],
+                      [
+                        "cat",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "missing",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": -1.0,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "constant"
+                                  }
+                                }
+                              ],
+                              [
+                                "encode",
+                                {
+                                  "class": "OneHotEncoder",
+                                  "params": {
+                                    "categories": "auto",
+                                    "drop": null,
+                                    "dtype": "float64",
+                                    "feature_name_combiner": "concat",
+                                    "handle_unknown": "ignore",
+                                    "max_categories": null,
+                                    "min_frequency": null,
+                                    "sparse_output": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_AGEG5YR",
+                          "SEXVAR",
+                          "_RACE",
+                          "EDUCA",
+                          "INCOME3",
+                          "EMPLOY1",
+                          "MARITAL",
+                          "RENTHOM1",
+                          "_SMOKER3",
+                          "ECIGNOW3",
+                          "PRIMINS2",
+                          "PERSDOC3",
+                          "CHECKUP1",
+                          "VETERAN3",
+                          "EXERANY2",
+                          "DRNKANY6",
+                          "MEDCOST1"
+                        ]
+                      ]
+                    ],
+                    "verbose": false,
+                    "verbose_feature_names_out": true
+                  }
+                }
+              ],
+              [
+                "select",
+                {
+                  "class": "SelectKBest",
+                  "params": {
+                    "k": 30,
+                    "score_func": "f_classif"
+                  }
+                }
+              ],
+              [
+                "dense",
+                {
+                  "class": "FunctionTransformer",
+                  "params": {
+                    "accept_sparse": false,
+                    "check_inverse": true,
+                    "feature_names_out": "one-to-one",
+                    "func": "dense32",
+                    "inv_kw_args": null,
+                    "inverse_func": null,
+                    "kw_args": null,
+                    "validate": false
+                  }
+                }
+              ],
+              [
+                "model",
+                {
+                  "class": "RandomForestClassifier",
+                  "params": {
+                    "bootstrap": true,
+                    "categorical_features": null,
+                    "ccp_alpha": 0.0,
+                    "class_weight": null,
+                    "criterion": "gini",
+                    "max_depth": 12,
+                    "max_features": "sqrt",
+                    "max_leaf_nodes": null,
+                    "max_samples": null,
+                    "min_impurity_decrease": 0.0,
+                    "min_samples_leaf": 10,
+                    "min_samples_split": 2,
+                    "min_weight_fraction_leaf": 0.0,
+                    "monotonic_cst": null,
+                    "n_estimators": 50,
+                    "n_jobs": 6,
+                    "oob_score": false,
+                    "random_state": 42,
+                    "verbose": 0,
+                    "warm_start": false
+                  }
+                }
+              ]
+            ],
+            "transform_input": [
+              "X_val"
+            ],
+            "verbose": false
+          }
+        },
+        "encoded_width": 111,
+        "selected_count": 30,
+        "selected_columns": [
+          "num___BMI5",
+          "num__CHILDREN",
+          "cat___AGEG5YR_1.0",
+          "cat___AGEG5YR_2.0",
+          "cat___AGEG5YR_3.0",
+          "cat___AGEG5YR_11.0",
+          "cat___AGEG5YR_12.0",
+          "cat___AGEG5YR_13.0",
+          "cat__EDUCA_6.0",
+          "cat__INCOME3_2.0",
+          "cat__INCOME3_4.0",
+          "cat__EMPLOY1_1.0",
+          "cat__EMPLOY1_7.0",
+          "cat__EMPLOY1_8.0",
+          "cat__MARITAL_3.0",
+          "cat__MARITAL_5.0",
+          "cat___SMOKER3_1.0",
+          "cat___SMOKER3_3.0",
+          "cat___SMOKER3_4.0",
+          "cat__PRIMINS2_1.0",
+          "cat__PRIMINS2_3.0",
+          "cat__PERSDOC3_2.0",
+          "cat__PERSDOC3_3.0",
+          "cat__CHECKUP1_1.0",
+          "cat__VETERAN3_0.0",
+          "cat__VETERAN3_1.0",
+          "cat__EXERANY2_0.0",
+          "cat__EXERANY2_1.0",
+          "cat__DRNKANY6_0.0",
+          "cat__DRNKANY6_1.0"
+        ]
+      },
+      "ET+RFE": {
+        "candidate": "ET+RFE",
+        "member": "İrem",
+        "options": [
+          {
+            "class_weight": null,
+            "fold_ap": [
+              0.2701381788264606,
+              0.26698658618864063,
+              0.2638028307455921,
+              0.26709211866046617,
+              0.2694518892763998
+            ],
+            "mean_ap": 0.26749432073951185
+          },
+          {
+            "class_weight": "balanced",
+            "fold_ap": [
+              0.2703134222715422,
+              0.26534168384044077,
+              0.2616898100573096,
+              0.2649558012723052,
+              0.2703210354597159
+            ],
+            "mean_ap": 0.26652435058026275
+          }
+        ],
+        "class_weight": null,
+        "threshold": 0.12746086210912144,
+        "operator": ">=",
+        "positive_class": 1,
+        "threshold_hex": "0x1.050a33523aa8cp-3",
+        "within_2e_15": 2,
+        "pooled_oof": {
+          "TP": 13916,
+          "FP": 48620,
+          "FN": 7490,
+          "TN": 209313,
+          "AP": 0.2669608733886724,
+          "Precision": 0.22252782397339133,
+          "Recall": 0.6500981033355134,
+          "F1": 0.33156226918586645
+        },
+        "pipeline": {
+          "class": "Pipeline",
+          "params": {
+            "memory": null,
+            "steps": [
+              [
+                "pre",
+                {
+                  "class": "ColumnTransformer",
+                  "params": {
+                    "n_jobs": null,
+                    "remainder": "drop",
+                    "sparse_threshold": 1.0,
+                    "transformer_weights": null,
+                    "transformers": [
+                      [
+                        "num",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "median",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": null,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "median"
+                                  }
+                                }
+                              ],
+                              [
+                                "scale",
+                                {
+                                  "class": "StandardScaler",
+                                  "params": {
+                                    "copy": true,
+                                    "with_mean": true,
+                                    "with_std": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_BMI5",
+                          "SLEPTIM1",
+                          "CHILDREN"
+                        ]
+                      ],
+                      [
+                        "cat",
+                        {
+                          "class": "Pipeline",
+                          "params": {
+                            "memory": null,
+                            "steps": [
+                              [
+                                "missing",
+                                {
+                                  "class": "SimpleImputer",
+                                  "params": {
+                                    "add_indicator": false,
+                                    "copy": true,
+                                    "fill_value": -1.0,
+                                    "keep_empty_features": false,
+                                    "missing_values": {
+                                      "missing": "NaN"
+                                    },
+                                    "strategy": "constant"
+                                  }
+                                }
+                              ],
+                              [
+                                "encode",
+                                {
+                                  "class": "OneHotEncoder",
+                                  "params": {
+                                    "categories": "auto",
+                                    "drop": null,
+                                    "dtype": "float64",
+                                    "feature_name_combiner": "concat",
+                                    "handle_unknown": "ignore",
+                                    "max_categories": null,
+                                    "min_frequency": null,
+                                    "sparse_output": true
+                                  }
+                                }
+                              ]
+                            ],
+                            "transform_input": [
+                              "X_val"
+                            ],
+                            "verbose": false
+                          }
+                        },
+                        [
+                          "_AGEG5YR",
+                          "SEXVAR",
+                          "_RACE",
+                          "EDUCA",
+                          "INCOME3",
+                          "EMPLOY1",
+                          "MARITAL",
+                          "RENTHOM1",
+                          "_SMOKER3",
+                          "ECIGNOW3",
+                          "PRIMINS2",
+                          "PERSDOC3",
+                          "CHECKUP1",
+                          "VETERAN3",
+                          "EXERANY2",
+                          "DRNKANY6",
+                          "MEDCOST1"
+                        ]
+                      ]
+                    ],
+                    "verbose": false,
+                    "verbose_feature_names_out": true
+                  }
+                }
+              ],
+              [
+                "select",
+                {
+                  "class": "RFE",
+                  "params": {
+                    "estimator": {
+                      "class": "DecisionTreeClassifier",
+                      "params": {
+                        "categorical_features": null,
+                        "ccp_alpha": 0.0,
+                        "class_weight": null,
+                        "criterion": "gini",
+                        "max_depth": 5,
+                        "max_features": null,
+                        "max_leaf_nodes": null,
+                        "min_impurity_decrease": 0.0,
+                        "min_samples_leaf": 20,
+                        "min_samples_split": 2,
+                        "min_weight_fraction_leaf": 0.0,
+                        "monotonic_cst": null,
+                        "random_state": 42,
+                        "splitter": "best"
+                      }
+                    },
+                    "importance_getter": "auto",
+                    "n_features_to_select": 20,
+                    "step": 0.2,
+                    "verbose": 0
+                  }
+                }
+              ],
+              [
+                "dense",
+                {
+                  "class": "FunctionTransformer",
+                  "params": {
+                    "accept_sparse": false,
+                    "check_inverse": true,
+                    "feature_names_out": "one-to-one",
+                    "func": "dense32",
+                    "inv_kw_args": null,
+                    "inverse_func": null,
+                    "kw_args": null,
+                    "validate": false
+                  }
+                }
+              ],
+              [
+                "model",
+                {
+                  "class": "ExtraTreesClassifier",
+                  "params": {
+                    "bootstrap": false,
+                    "categorical_features": null,
+                    "ccp_alpha": 0.0,
+                    "class_weight": null,
+                    "criterion": "gini",
+                    "max_depth": 12,
+                    "max_features": "sqrt",
+                    "max_leaf_nodes": null,
+                    "max_samples": null,
+                    "min_impurity_decrease": 0.0,
+                    "min_samples_leaf": 10,
+                    "min_samples_split": 2,
+                    "min_weight_fraction_leaf": 0.0,
+                    "monotonic_cst": null,
+                    "n_estimators": 50,
+                    "n_jobs": 6,
+                    "oob_score": false,
+                    "random_state": 42,
+                    "verbose": 0,
+                    "warm_start": false
+                  }
+                }
+              ]
+            ],
+            "transform_input": [
+              "X_val"
+            ],
+            "verbose": false
+          }
+        },
+        "encoded_width": 111,
+        "selected_count": 20,
+        "selected_columns": [
+          "num___BMI5",
+          "num__SLEPTIM1",
+          "cat___AGEG5YR_4.0",
+          "cat___AGEG5YR_9.0",
+          "cat__EMPLOY1_7.0",
+          "cat__EMPLOY1_8.0",
+          "cat__MARITAL_3.0",
+          "cat__MARITAL_5.0",
+          "cat___SMOKER3_4.0",
+          "cat__PRIMINS2_3.0",
+          "cat__PERSDOC3_2.0",
+          "cat__EXERANY2_-1.0",
+          "cat__EXERANY2_0.0",
+          "cat__EXERANY2_1.0",
+          "cat__DRNKANY6_-1.0",
+          "cat__DRNKANY6_0.0",
+          "cat__DRNKANY6_1.0",
+          "cat__MEDCOST1_-1.0",
+          "cat__MEDCOST1_0.0",
+          "cat__MEDCOST1_1.0"
+        ]
+      }
+    },
+    "preferred": "LR+L1",
+    "reconstruction": [
+      "prepare() ile ortak eğitim kümesini kur ve control eşitliğini doğrula.",
+      "BLAS 1 ile her aday için build_pipeline(candidate, class_weight) kullan.",
+      "Tüm eğitimde uyarla. pipeline, selected_columns ve sıralarını karşılaştır.",
+      "stable_positive içindeki sabit ağaç toplama sırasını ve sınıf 1'i kullan.",
+      "Kayıtlı float eşiğe >= uygula. Testte yeniden ayarlama yapma."
+    ]
+  },
+  "measurements": {
+    "seconds": {
+      "LR+L1": 57.967466699992656,
+      "RF+ANOVA": 43.585960199998226,
+      "ET+RFE": 87.35132600000361
+    }
+  }
+}
