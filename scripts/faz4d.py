@@ -1,7 +1,7 @@
 """HİM-VERSE • Faz 4D. Ekip için eğitim kararı ve yeniden üretim aracı.
 
 Faz 2B ve 4A–4C ortak kodundan Codex desteğiyle uyarlanmıştır.
-Defterler yalnız kayıtlı tablo verileri olarak okunur. ALMS teslimi değildir.
+Test öncesi seçim, docs/deney altındaki değişmez eğitim defterleriyle denetlenir.
 """
 import argparse
 import csv
@@ -508,13 +508,17 @@ def read_book(path, route, folds):
     return stats, {k:v for k,v in records.items() if k[2] == "Tam"}
 
 
+def locked_input(name):
+    return Path("docs/deney", name + ".json") if name.endswith(".ipynb") else Path(name)
+
+
 def decide():
     for name, expected in INPUTS.items():
-        assert sha256(Path(name).read_bytes()).hexdigest() == expected, name
+        assert sha256(locked_input(name).read_bytes().replace(b"\r\n", b"\n")).hexdigest() == expected, name
     locked = json.loads(Path("docs/bolme_kontrol.json").read_text("utf8"))
     combined, common = {}, None
     for i, method in enumerate(MEMBERS, 1):
-        book, shared = read_book(next(Path(p) for p in INPUTS if p.endswith(f"_{i}.ipynb")),
+        book, shared = read_book(next(locked_input(p) for p in INPUTS if p.endswith(f"_{i}.ipynb")),
                                  method, locked["capraz_dogrulama"]["katlar"])
         assert len(shared) == 25 and sum(v[2] is not None for v in shared.values()) == 20
         if common is not None:

@@ -6,7 +6,20 @@ Demografi, yaşam tarzı ve sağlık hizmetlerine erişimle ilgili 20 anket alan
 
 [§9 ekip tablosu ve 17 yolun karşılaştırması](docs/faz6a_ekip_tablosu.md) · [Test sonuçları](docs/faz5a_sonuc.md) · [Hata analizi](docs/faz5b_hata_analizi.md)
 
-**Durum · Faz 6A.** Model karşılaştırması ve tek nihai test tamamlandı. Ana rapor ve video hazırlanıyor. Kapak için video bağlantısı ve resmî teslim tarihi bekleniyor. Nihai PDF hazır olduğunda eklenecek. [İlk proje önerisi](docs/HIM-VERSE_FET445_ProjectOutline.pdf) başlangıç planını belgeliyor.
+## Final teslimi
+
+[Proje raporu (PDF)](HakanDolay_23040301075_HIM-VERSE_FET445_ProjectReport.pdf) · [YouTube sunumu](https://youtu.be/hwpKDz5cGGg) · [MP4 dosyası](HakanDolay_23040301075_HIM-VERSE_FET445_Presentation.mp4)
+
+**30 Aralık 2026, 13.00** · HİM-VERSE · Hakan Dolay, Mert Bilge ve İrem Altuntaş
+
+| Başlangıç | Sunumu yapan | Konu |
+|---|---|---|
+| [00:00](https://youtu.be/hwpKDz5cGGg?t=0) | Hakan | Araştırma sorusu, dört hastalık grubu, ortak bölme ve L1 |
+| [01:54](https://youtu.be/hwpKDz5cGGg?t=114) | Mert | Eksik yanıtlar, sınıf dengesi, yaş ve ANOVA |
+| [04:47](https://youtu.be/hwpKDz5cGGg?t=287) | İrem | RFE, üç modelin karşılaştırılması ve hata matrisi |
+| [06:44](https://youtu.be/hwpKDz5cGGg?t=404) | Hakan | Duyarlılık hedefi ve çalışmanın sınırları |
+
+[İlk proje önerisi](docs/HIM-VERSE_FET445_ProjectOutline.pdf) başlangıç planını belgeliyor.
 
 ## Temel sonuç
 
@@ -26,7 +39,9 @@ python -B scripts/faz6a.py --verify
 
 - [5A](scripts/faz5a.py) genel test kaydını, matrisleri ve raporu denetler.
 - [5B](scripts/faz5b.py) genel matrislerden hata oranlarını hesaplayıp raporla karşılaştırır.
-- [6A](scripts/faz6a.py) üç defterin kayıtlı tablolarını [4D kararı](docs/faz4d_karar.json) ve [5A genel sonuçları](docs/faz5a_sonuc.json) ile karşılaştırır. Kaynak dosyaların özetleri sabittir. Defterleri yeniden kaydetmek bu denetimi etkiler.
+- [6A](scripts/faz6a.py) üç defterin kayıtlı tablolarını [4D kararı](docs/faz4d_karar.json) ve [5A genel sonuçları](docs/faz5a_sonuc.json) ile karşılaştırır. Her teslim defterinin son tablosunda yalnız ilgili finalistin **tek testten** alınmış beş ölçümü vardır. Çizgi, o adayın teste girmediğini gösterir.
+
+[Deney arşivi](docs/deney) test açılmadan önce kaydedilmiş üç defterin değişmeden saklanan JSON kopyalarını içerir. Bu kopyalar çalıştırılmaz. 4D özgün dosya özetlerini bu arşivden doğrular. 6A ayrıca teslim defterlerindeki deney hücrelerini ve son test sütununu kontrol eder. Kaydedilmiş sonuçları denetlerken dosyaları yeniden kaydetmeyin.
 
 ## Eğitim çalışmasını yeniden üretme
 

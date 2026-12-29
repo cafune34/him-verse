@@ -117,8 +117,16 @@ def decide(lock):
     combined, times, sources, common = {}, {}, {}, None
     for i, method in enumerate(MEMBERS, 1):
         path = next(p for p in folders if p.endswith(f"_{i}.ipynb"))
-        assert sha256((ROOT/path).read_bytes().replace(b"\r\n", b"\n")).hexdigest() == folders[path]
+        original = DOCS / "deney" / (path + ".json")
+        assert sha256(original.read_bytes().replace(b"\r\n", b"\n")).hexdigest() == folders[path]
         book, durations, shared = read_book(ROOT/path, method, folds)
+        assert (book, durations, shared) == read_book(original, method, folds)
+        source = json.loads(original.read_text("utf8"))["cells"]
+        current = json.loads((ROOT/path).read_text("utf8"))["cells"]
+        assert len(source) == len(current)
+        for a, b in zip(source[:-3], current[:-3], strict=True):
+            if a["cell_type"] == "code":
+                assert a == b, path
         sources[method] = (path, sum(v[1] for v in durations.values()))
         for name, duration in durations.items():
             times.setdefault(name, duration)  # Ortak Tam yollarında ilk kaynak 4A.
@@ -179,6 +187,16 @@ def audit():
                     [tp/(tp+fp),tp/(tp+fn),2*tp/(2*tp+fp+fn)], atol=1e-14)
     assert all(max(final["models"],key=lambda k:final["models"][k]["test"][m]) == lock["preferred"]
                for m in (*METRICS,"ROC_AUC"))
+    # Test sütunu yalnızca seçilen modele aittir. Kaynak JSON daha önce doğrulandı.
+    for key, data in final["models"].items():
+        path, _ = sources[key.split("+")[1]]
+        cells = json.loads((ROOT/path).read_text("utf8"))["cells"]
+        rows = table_rows(cells[-3])
+        wanted = key.replace("+", "")
+        assert len(rows) == 9 and sum(row[0] == wanted for row in rows) == 1
+        score = "".join(f"{m} {data['test'][m]:.6f}" for m in (*METRICS, "ROC_AUC"))
+        for row in rows:
+            assert row[-1] == (score if row[0] == wanted else "—"), (path, row[0])
     return lock, final["models"], stats, times, sources
 
 
