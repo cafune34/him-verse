@@ -8,9 +8,11 @@ Demografi, yaşam tarzı ve sağlık hizmetlerine erişimle ilgili 20 anket alan
 
 ## Final teslimi
 
-[Proje raporu (PDF)](HakanDolay_23040301075_HIM-VERSE_FET445_ProjectReport.pdf) · [YouTube sunumu](https://youtu.be/hwpKDz5cGGg) · [MP4 dosyası](HakanDolay_23040301075_HIM-VERSE_FET445_Presentation.mp4)
+[Proje raporu (PDF)](HakanDolay_23040301075_HIM-VERSE_FET445_ProjectReport.pdf) · [PowerPoint sunumu](HakanDolay_23040301075_HIM-VERSE_FET445_Presentation.pptx) · [YouTube sunumu](https://youtu.be/hwpKDz5cGGg) · [MP4 dosyası](HakanDolay_23040301075_HIM-VERSE_FET445_Presentation.mp4)
 
-**30 Aralık 2026, 13.00** · HİM-VERSE · Hakan Dolay, Mert Bilge ve İrem Altuntaş
+[BRFSS 2025 veri seti (ZIP)](data/LLCP2025_XPT.zip) · [Veri kaynağı ve dosya doğrulama](data/README.md)
+
+**ALMS son teslimi 30 Aralık 2026, 23.59** · HİM-VERSE · Hakan Dolay, Mert Bilge ve İrem Altuntaş
 
 | Başlangıç | Sunumu yapan | Konu |
 |---|---|---|
@@ -45,7 +47,7 @@ python -B scripts/faz6a.py --verify
 
 ## Eğitim çalışmasını yeniden üretme
 
-Aşağıdaki adımlar yalnız eğitimi yeniden üretmek isteyenler içindir. Kayıtlı sonuçları korumak için defterlerin deneme kopyalarını kullanın. Ortak kaynak, depo klasörünün yanında bulunan `../him-verse/LLCP2025.XPT` dosyasıdır. Yıllık arşivi yerelde açın ve tek bir XPT kopyası kullanın. Ham veri depoya dahil değildir.
+Aşağıdaki adımlar yalnız eğitimi yeniden üretmek isteyenler içindir. Kayıtlı sonuçları korumak için defterlerin deneme kopyalarını kullanın. Ortak kaynak, depo klasörünün yanında bulunan `../him-verse/LLCP2025.XPT` dosyasıdır. Depodaki [veri arşivini](data/LLCP2025_XPT.zip) açarak bu konuma tek bir XPT kopyası yerleştirin. [CDC yıllık veri sayfası](https://www.cdc.gov/brfss/annual_data/annual_2025.html) belgeleri ve özgün kaynağı içerir.
 
 1. [Veri protokolünü](docs/ortak_protokol.md), [31 alanlık sözlüğü](docs/veri_sozlugu.csv) ve [ortak ayrımı](docs/bolme_kontrol.json) inceleyin.
 2. Windows x64, Python 3.12.10 ve [sabit paket sürümlerini](requirements.txt) kullanın. Kayıtlı ortam NumPy 2.5.5, pandas 3.1.2, scikit-learn 1.10.0 ve JupyterLab 4.7.0 içerir. İlk kurulum için depo kökünde şu komutları kullanın.
